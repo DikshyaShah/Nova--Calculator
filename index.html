@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nova Calculator - A modern calculator built with JavaScript.">
+    <title>Nova Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <header class="top-bar">
+            <a href="#" class="brand">✦ NOVA</a>
+
+            <button
+                class="theme-toggle"
+                id="themeToggle"
+                type="button"
+                aria-label="Switch theme"
+            >
+                ☀
+            </button>
+        </header>
+
+        <section class="calculator">
+
+            <div class="calculator-header">
+                <div>
+                    <p class="eyebrow">SMART CALCULATOR</p>
+                    <h1>Calculator</h1>
+                </div>
+
+                <span class="status-dot">● Online</span>
+            </div>
+
+            <div class="display">
+                <div class="previous-operand" id="previousOperand">
+                    Ready to calculate
+                </div>
+
+                <div
+                    class="current-operand"
+                    id="currentOperand"
+                    aria-live="polite">
+                    0
+                </div>
+            </div>
+
+            <div class="button-grid">
+
+                <button class="btn utility" type="button" data-action="clear">AC</button>
+                <button class="btn utility" type="button" data-action="delete">DEL</button>
+                <button class="btn operator" type="button" data-action="percent">%</button>
+                <button class="btn operator" type="button" data-operator="/">÷</button>
+
+                <button class="btn" type="button" data-number="7">7</button>
+                <button class="btn" type="button" data-number="8">8</button>
+                <button class="btn" type="button" data-number="9">9</button>
+                <button class="btn operator" type="button" data-operator="*">×</button>
+
+                <button class="btn" type="button" data-number="4">4</button>
+                <button class="btn" type="button" data-number="5">5</button>
+                <button class="btn" type="button" data-number="6">6</button>
+                <button class="btn operator" type="button" data-operator="-">−</button>
+
+                <button class="btn" type="button" data-number="1">1</button>
+                <button class="btn" type="button" data-number="2">2</button>
+                <button class="btn" type="button" data-number="3">3</button>
+                <button class="btn operator" type="button" data-operator="+">+</button>
+
+                <button class="btn utility" type="button" data-action="sign">±</button>
+                <button class="btn" type="button" data-number="0">0</button>
+                <button class="btn" type="button" data-action="decimal">.</button>
+                <button class="btn equals" type="button" data-action="calculate">=</button>
+
+            </div>
+
+            <section class="history-section" aria-label="Calculation history">
+                <div class="history-header">
+                    <h2>Calculation History</h2>
+                    <button id="clearHistory" type="button">Clear History</button>
+                </div>
+
+                <div id="historyList">
+                    <p class="empty-history">No calculations yet.</p>
+                </div>
+            </section>
+
+            <p class="keyboard-hint">
+                TIP: You can also use your keyboard
+            </p>
+
+        </section>
+
+        <footer class="footer">
+            Crafted with HTML, CSS & JavaScript
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
